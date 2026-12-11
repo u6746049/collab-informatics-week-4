@@ -11,6 +11,7 @@ How does each format store a patient's `id` and `status`?
 - XML: Stores id and status as attributes of the patient element.
 - JSON: Stores id and status as key-value pairs.
 
+
 ## 2. Lists
 
 How does each format store Amina Noor's list of allergies?
