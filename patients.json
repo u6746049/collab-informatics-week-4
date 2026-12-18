@@ -48,6 +48,19 @@
             "unit": "mmHg"
           }
         ]
+      },
+      {
+        "id": "P-103",
+        "status": "stable",
+        "name": "<b>Injected</b>",
+        "ward": "General",
+        "condition": "Test patient",
+        "contact": {
+          "phone": "555-0199",
+          "preferredLanguage": "English"
+        },
+        "allergies": [],
+        "observations": []
       }
     ]
   }

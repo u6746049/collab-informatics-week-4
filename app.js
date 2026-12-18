@@ -80,7 +80,7 @@ function createPatientCard(patient) {
   card.querySelector(".patient-allergies").textContent =
     "Allergies: " + (allergies.length > 0 ? allergies.join(", ") : "None recorded");
 
-  // TODO 8 — Loop through the observations array.
+  // TODO 8 — Loop through  the observations array.
   //   For each observation object, create an <li>, set its textContent to
   //   code, value and unit (for example "HR 118 bpm"), and append it to observationList.
   //   Hint: (patient.observations ?? []).forEach(obs => { ... })
